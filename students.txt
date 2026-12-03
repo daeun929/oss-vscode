@@ -1,0 +1,10 @@
+kim 85
+lee 92
+park 70
+choi 60
+jung 95
+kang 78
+yoon 88
+han 55
+oh 66
+seo 81
